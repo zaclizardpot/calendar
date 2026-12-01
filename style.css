@@ -1,0 +1,228 @@
+body{
+    background: linear-gradient(to right, rgb(226, 209, 209), rgb(255, 178, 178));
+
+}
+h1{
+    font-size: 50px;
+    font-family: 'Courier New', Courier, monospace;
+}
+h2{
+    font-size: 30px;
+    text-align: center;
+    
+}
+.calendar-section{
+    width: 100%;    
+    max-width: 846px;
+    min-width: 0;
+}
+.calendar{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    width: 100%;
+    border: 3px solid gray;
+    background-color:rgba(224, 230, 191, 0.792);
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.calendar-navigation{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.right-button{
+    background:transparent;
+    font-size: 35px;
+    border: none;
+}
+.left-button{
+    background:transparent;
+    font-size: 35px;
+    transform: rotate(180deg);
+    border: none;
+}
+.calendar-grid-head:nth-child(7n){
+    border: none;
+}
+.calendar-day:nth-child(7n){
+    border-right: none;
+}
+.calendar-grid-head{
+    padding: 15px 0;
+    text-align: center;
+    border-right: 1px solid black;
+}
+.month-group{
+    align-items: center;
+    gap: 3px;
+    display: flex;
+}
+.calendar-day{
+    background: transparent;
+    flex-direction: column;
+    min-width: 0;
+    display: flex;
+    text-align: left;
+    font-size: 12px;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px;
+    border: none;
+    border-right: 1px solid black;
+    border-top: 1px solid black;
+    height: 95px;
+    overflow: hidden;
+}
+.calendar-day:hover{
+    background-color: #f9dce5;
+}
+.navigation-text{
+    margin-left: 10px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 18px;
+    width: 85px;
+    text-align: center;
+}
+.sidebar{
+    border: 1px solid rgb(227, 244, 221);
+    border-radius: 20px;
+    width: 186px;
+    align-self: flex-start;
+    padding: 10px 34px;
+    background-color: rgb(240, 248, 255);
+}
+.horizontal-box1{
+    display: flex;
+    gap: 85px; 
+    margin: 0 0 0 3vw;
+}
+a{
+    width: 8vw;
+    font-size:22px;
+    text-decoration: none;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: block;
+    border-radius: 10px;
+    padding: 5px;
+    text-align: center;
+}
+a:hover{
+    transform: translateY(-4px) translateX(4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+.other-month{
+    background-color: rgb(215, 214, 214);
+    flex-direction: column;
+    min-width: 0;
+    display: flex;
+    text-align: left;
+    font-size: 12px;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px;
+    border-right: 1px solid black;
+    border-top: 1px solid black;
+    height: 95px;
+}
+[hidden] {
+  display: none !important;
+}
+.is-today .day-number {
+  font-weight: bold;
+  color: #a32d62;
+}
+
+.calendar-events {
+  display: block;
+  min-width: 0;
+  margin-top: 8px;
+}
+
+/* 月曆裡的小事項標籤 */
+.calendar-event {
+  display: block;
+  margin-top: 2px;
+  padding: 2px 6px;
+
+  border: 1px solid #d890a5;
+  border-radius: 6px;
+  background-color: #f9dce5;
+  color: #653c4a;
+  font-size: 0.85rem;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 當日畫面 */
+.day-view {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.record-form {
+  display: grid;
+  gap: 16px;
+}
+
+.record-form label {
+  display: grid;
+  gap: 6px;
+}
+
+.record-form input,
+.record-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+}
+
+.day-record {
+  margin-bottom: 16px;
+  padding: 16px;
+  border: 1px solid #d890a5;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.record-content {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.back-button{
+    position: relative;
+    padding: 16px 14px 8px;
+    border: 2px solid #B84A68;
+    border-radius: 10px;
+    background-color: #F6A6B6;
+    color: #57182C;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.back-button::before,
+.back-button::after {
+    content: "";
+    position: absolute;
+    top: -7px;
+    width: 6px;
+    height: 13px;
+    border-radius: 4px;
+    background-color: #B84A68;
+}
+
+.back-button::before {
+    left: 18px;
+}
+
+.back-button::after {
+    right: 18px;
+}
+
+.back-button:hover {
+    background-color: #FABBC8;
+}

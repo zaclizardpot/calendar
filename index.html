@@ -1,0 +1,39 @@
+<!DOCTYPE HTML>
+<html lang="zh-TW">
+    <head>
+        <meta charset="utf-8">
+        <title>Our Calendar</title>
+        <link rel="stylesheet" href="./style.css">
+        <script src="./script.js" defer></script>
+    </head>
+    <body>
+        <h1>Our Calendar</h1>
+        <div class="horizontal-box1">
+            <div class="sidebar">
+                <a href="#calendar">calendar</a>
+            </div>
+            <div class="calendar-section">
+                <h2 class="calendar-caption"></h2>
+                <div class="calendar" id="calendar" name="calendar">
+                    <div class="calendar-grid-head">Sun</div>
+                    <div class="calendar-grid-head">Mon</div>
+                    <div class="calendar-grid-head">Tue</div>
+                    <div class="calendar-grid-head">Wed</div>
+                    <div class="calendar-grid-head">Thu</div>
+                    <div class="calendar-grid-head">Fri</div>
+                    <div class="calendar-grid-head">Sat</div>
+                </div>
+                <div class="calendar-navigation">
+                    <div class="month-group">
+                        <span id="last-month-label" class="navigation-text">October</span>
+                        <button type="button" class="left-button">➣</button>
+                    </div>
+                    <div class="month-group">
+                        <button type="button" class="right-button">➢</button>
+                        <span id="next-month-label" class="navigation-text">December</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
